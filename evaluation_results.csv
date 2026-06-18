@@ -1,0 +1,291 @@
+Strategy,Scenario_ID,Intent,Tone,Generated_Email,Fact_Recall_Score,Fact_Recall_Reasoning,Tone_Score,Tone_Reasoning,Clarity_Score,Clarity_Reasoning
+model_a,1,Follow up after a client discovery meeting,Formal and enthusiastic,"Subject: Follow-Up: Client Discovery Meeting and Preliminary Project Roadmap Proposal
+
+Dear [Client's Name],
+
+I hope this message finds you well. I would like to extend my sincere gratitude for your time during our discovery meeting on Tuesday. It was a pleasure to learn more about your vision and objectives.
+
+Attached to this email, you will find the preliminary project roadmap proposal we discussed. I believe it captures the essence of our conversation and outlines a clear path forward.
+
+To ensure we are aligned and to discuss any adjustments you might have in mind, I would like to propose a follow-up call next Thursday at 10:00 AM. Please let me know if this time works for you or if there are any other preferences.
+
+Thank you once again for your collaboration. I look forward to our continued partnership.
+
+Best regards,
+
+[Your Name]  
+[Your Position]  
+[Your Company]  
+[Your Contact Information]",5,"The AI-generated email accurately includes all mandated key facts: it thanks the client for their time on Tuesday, mentions the attached preliminary project roadmap proposal, and requests a follow-up call next Thursday at 10:00 AM. The tone is formal and enthusiastic, aligning well with the intent. There are no inaccuracies or omissions, making it a perfect match for the requirements.",5,"The AI-generated email maintains a formal tone throughout, expressing gratitude and enthusiasm appropriately. It effectively communicates the key facts, including thanking the client, mentioning the attached proposal, and requesting a follow-up call. The language used is professional and aligns well with the requested tone, making it suitable for a business context.",5,"The email demonstrates flawless structural packaging with a distinct subject line, proper greeting, clear paragraphs, and a clean sign-off. Each section is well-defined, making it easy to read and understand. The tone is formal and enthusiastic, aligning perfectly with the intent. All mandated key facts are included and presented clearly."
+model_a,2,Request deadline extension for system integration,Apologetic yet professional,"Subject: Request for Deadline Extension: System Integration
+
+Dear [Recipient's Name],
+
+I hope this message finds you well. I am writing to discuss the upcoming deadline for the system integration project, initially set for Friday, June 26.
+
+Unfortunately, we encountered an unexpected upstream API schema change that has disrupted the functionality of the data synchronization module. As a result, I must request an extension to ensure we can address these issues thoroughly.
+
+Would it be possible to extend the deadline to Tuesday, June 30? I sincerely apologize for any inconvenience this may cause and appreciate your understanding as we work to resolve these challenges.
+
+Thank you for your consideration.
+
+Best regards,
+
+[Your Name]  
+[Your Position]  
+[Your Contact Information]",5,"The AI-generated email accurately includes all the mandated key facts: the initial deadline of June 26, the unexpected upstream API schema change affecting the data synchronization module, and the requested new deadline of June 30. The tone is appropriately apologetic and professional. There are no false information or major omissions, making it a seamless and accurate representation of the request.",4,"The AI-generated email maintains a professional tone while also expressing an apologetic sentiment regarding the deadline extension request. It clearly outlines the reason for the request and conveys a sense of urgency without being overly casual. The structure and language used align well with the requested tone, making it appropriate for the context. However, the phrase 'I must request an extension' could be perceived as slightly less apologetic than desired, but overall, it remains within the acceptable range of tone alignment.",5,"The email has a clear subject line, a proper greeting, and a structured format with distinct paragraphs that enhance readability. Each paragraph addresses a specific aspect of the request, maintaining a professional and apologetic tone throughout. The sign-off is also appropriately formatted. Therefore, it meets all the criteria for flawless structural packaging."
+model_a,3,Urgent notification regarding database downtime,Urgent and transparent,"Subject: Urgent Notification: Scheduled Database Downtime Tonight
+
+Dear Team,
+
+I am writing to inform you of an urgent matter regarding our database. Emergency maintenance is scheduled for tonight at 11:00 PM, and we anticipate an estimated downtime of approximately 45 minutes.
+
+During this maintenance window, all staging and production application environments will be temporarily inaccessible. We understand the impact this may have on your work, and we appreciate your understanding as we perform these necessary updates.
+
+Thank you for your attention to this matter.
+
+Best regards,
+
+[Your Name]",5,"The AI-generated email accurately includes all mandated key facts regarding the emergency database maintenance, including the scheduled time, estimated downtime, and the inaccessibility of staging and production environments. There are no false information or major omissions, and the tone is appropriately urgent and transparent. Therefore, it meets the highest standard for Fact Recall Accuracy.",4,"The AI-generated email conveys the urgency of the situation and includes all mandated key facts. However, the tone lacks a sense of urgency and transparency, particularly in the closing remarks, which feel more appreciative than urgent. Phrases like 'we appreciate your understanding' dilute the urgency required for an emergency notification. Therefore, while it is mostly aligned with the requested tone, it does not fully capture the necessary urgency, leading to a score of 4.",4,"The email has a clear subject line and proper greeting. The content is structured into distinct paragraphs, making it easy to read. However, it lacks a specific call to action regarding saving work and logging off, which is a critical piece of information for the recipients. This omission affects the overall clarity and urgency of the message."
+model_a,4,Congratulate a colleague on a successful research paper publication,Warm and celebratory,"Subject: Congratulations on Your Publication!
+
+Hi [Colleague's Name],
+
+I am thrilled to hear that your paper on Green AI and Knowledge Distillation has been accepted! This is a fantastic achievement, and I can't wait to see you present it at the upcoming CVPR 2026 workshop.
+
+To celebrate this milestone, I would love to invite you for coffee on campus tomorrow morning. It will be a great opportunity to toast your success and discuss your exciting research.
+
+Congratulations once again!
+
+Best,  
+[Your Name]",5,"The AI-generated email accurately includes all the mandated key facts: it congratulates the colleague on their paper about Green AI and Knowledge Distillation, mentions the acceptance for the CVPR 2026 workshop, and extends an invitation for coffee on campus the next morning. There are no inaccuracies or omissions, making it a seamless and warm congratulatory message.",4,"The AI-generated email effectively conveys a warm and celebratory tone, aligning well with the intent to congratulate a colleague. It expresses excitement about the achievement and includes an invitation for coffee to celebrate, which adds a personal touch. However, the phrase 'fantastic achievement' could be perceived as slightly less warm than 'huge congratulations,' which is more enthusiastic. Overall, the tone is appropriate and mostly aligns with the requested style, warranting a score of 4.",4,"The AI-generated email contains a distinct subject line, a proper greeting, and clear paragraphs. The structure is easy to follow, with a logical flow from congratulations to an invitation for coffee. However, it lacks a more personal touch in the congratulatory message, which could enhance the warmth of the tone. Overall, it meets most structural requirements but could improve slightly in emotional engagement."
+model_a,5,Reject a vendor proposal gracefully,"Polite, firm, and professional","Subject: Vendor Proposal Decision
+
+Dear [Vendor's Name],
+
+I hope this message finds you well. I want to extend my gratitude for the time and effort you invested in presenting your cloud migration services proposal. After a thorough review, we have decided to proceed with an internal engineering solution due to our current budget constraints.
+
+We appreciate your understanding in this matter and would like to keep your contact information on file for consideration in future fiscal years.
+
+Thank you once again for your proposal and your continued interest in working with us.
+
+Best regards,
+
+[Your Name]  
+[Your Position]  
+[Your Company]  
+[Your Contact Information]",5,"The AI-generated email accurately includes all the mandated key facts: it acknowledges the review of the proposal, states the decision to proceed with an internal solution due to budget constraints, and mentions keeping the vendor's contact information for future consideration. There are no false information or major omissions, making it a strong response.",4,"The AI-generated email maintains a polite and professional tone throughout, effectively expressing gratitude and providing a clear reason for the decision. However, it slightly lacks firmness in the rejection, which could be interpreted as too casual. Overall, it aligns well with the requested tone but does not fully capture the necessary firmness, leading to a score of 4.",4,"The AI-generated email contains a clear subject line, a proper greeting, and a clean sign-off. The paragraphs are well-structured and easy to read, maintaining a professional tone throughout. However, it slightly lacks the explicit mention of the thorough review of the proposal, which is a key fact mandated in the scenario. Despite this minor omission, the overall structure is strong and meets most of the rubric criteria effectively."
+model_a,6,Invite an external professor to be a keynote speaker at a seminar,Respectful and formal,"Subject: Invitation to Speak at the UIU AI Research Seminar
+
+Dear Professor [Last Name],
+
+I hope this message finds you in good health and high spirits. On behalf of the Department of Artificial Intelligence at UIU, I am honored to extend an invitation for you to be a keynote speaker at our upcoming AI Research Seminar scheduled for August 12.
+
+We would be delighted if you could present on the topic of Low-Resource NLP and Multilingual Benchmarks, as your expertise in this area would greatly enrich our discussions and provide valuable insights to our attendees.
+
+Please be assured that the department will cover all local honorariums and travel expenses associated with your visit.
+
+We sincerely hope you will consider this opportunity to share your knowledge and experience with our community. 
+
+Thank you for considering our invitation. I look forward to your positive response.
+
+Warm regards,
+
+[Your Name]  
+[Your Position]  
+Department of Artificial Intelligence  
+UIU",4,"The AI-generated email includes all the mandated key facts: it invites the professor to speak at the UIU AI Research Seminar on August 12, specifies the presentation topic of Low-Resource NLP and Multilingual Benchmarks, and states that the department will cover all local honorariums and travel expenses. However, it inaccurately identifies the department as the 'Department of Artificial Intelligence' instead of the 'Department of Computer Science and Engineering.' This misidentification is a significant detail that affects the accuracy of the invitation. Therefore, while the core items are present, the error warrants a score of 4.",4,"The AI-generated email maintains a respectful and formal tone throughout, aligning well with the requested tone for the invitation. It uses appropriate language and structure, effectively communicates the key facts, and expresses gratitude and anticipation for the professor's response. However, the phrase 'I hope this message finds you in good health and high spirits' introduces a slightly more casual element, which detracts from the overall formality. Despite this minor lapse, the overall tone remains largely formal and respectful, justifying a score of 4.",4,"The AI-generated email contains a clear subject line, a proper greeting, and well-structured paragraphs that enhance readability. It also includes a clean sign-off. However, it slightly deviates from the requested tone by being less formal in some phrases, such as 'I hope this message finds you in good health and high spirits,' which could be considered overly casual for a formal invitation. Despite this, the overall structure is strong and meets most of the rubric criteria."
+model_a,7,Requesting clarification on ambiguous API documentation,Direct and collaborative,"Subject: Clarification Needed on API Documentation
+
+Hi Team,
+
+I hope you're doing well. I'm currently working on integrating the web crawler module with the Pinecone vector database and have encountered some ambiguity in the API documentation.
+
+Specifically, the response payload block schema for the batch upsert endpoint is unclear. Could you provide a raw JSON payload example for a multi-vector payload? This would greatly assist in ensuring that the integration proceeds smoothly.
+
+Thank you for your collaboration on this matter.
+
+Best regards,
+
+[Your Name]",4,"The AI-generated email accurately includes the core items from the input scenario, such as the integration of the web crawler module with the Pinecone vector database and the request for clarification on the unclear response payload block schema for the batch upsert endpoint. However, it omits the specific mention of needing the example to help ensure parsers handle edge cases properly, which is a minor detail. Overall, the email is clear and maintains a direct and collaborative tone, justifying a score in the 3-4 range.",4,"The AI-generated email maintains a direct and collaborative tone, effectively addressing the ambiguity in the API documentation while requesting assistance. However, it slightly deviates from the requested tone by including a more casual greeting ('I hope you're doing well') which could be seen as unnecessary in a professional context. Overall, it aligns well with the intent but lacks the strict directness of the requested tone.",4,"The email has a clear subject line and proper greeting. The content is organized into distinct paragraphs, making it easy to read and understand. The sign-off is also appropriately included. However, the tone could be slightly more direct and collaborative, which is a minor issue. Overall, it meets the structural clarity requirements well."
+model_a,8,Remind students about code submission deadline,Firm and clear,"Subject: Reminder: Python Data Parsing Script Assignment Deadline
+
+Dear Students,
+
+This is a firm reminder that the Python data parsing script assignment is due this Sunday at 11:59 PM. Please ensure that your submissions are pushed directly to your assigned GitHub Classroom repositories.
+
+Be aware that late submissions will incur a penalty of 10% per day, so it is crucial to meet the deadline.
+
+Thank you for your attention to this matter.
+
+Best regards,
+
+[Your Name]  
+[Your Position]",4,"The AI-generated email accurately includes the key facts regarding the assignment deadline, the penalty for late submissions, and the requirement for submissions to be pushed to GitHub Classroom repositories. However, it lacks the explicit mention that email submissions will not be accepted, which is a significant detail. Therefore, it meets the core requirements but misses a minor detail, leading to a score of 4.",4,"The AI-generated email maintains a firm and clear tone, effectively communicating the urgency of the submission deadline and the penalties for late submissions. However, it lacks some of the detailed context provided in the human reference, such as the mention of office hours and the discussion board for assistance, which could enhance clarity and support for students. Overall, it aligns well with the requested tone but could be slightly improved for completeness.",4,"The email has a clear subject line, proper greeting, and a clean sign-off. However, the paragraphs could be structured more clearly, as the information about the penalty and submission instructions could be better separated for readability. Overall, it is well-structured but lacks some clarity in paragraph organization."
+model_a,9,Decline a meeting invitation due to scheduling conflict,Polite and constructive,"Subject: Re: Meeting Invitation for AgroNest System Analysis Sync
+
+Hi [Recipient's Name],
+
+Thank you for the invitation to the AgroNest system analysis sync scheduled for Monday at 2:00 PM. Unfortunately, I have a scheduling conflict due to a thesis progress review session at that time and will be unable to attend.
+
+Would it be possible to move the sync to Monday at 4:00 PM or alternatively, Tuesday morning? I believe this would allow me to contribute effectively to our discussion.
+
+I appreciate your understanding and look forward to your response.
+
+Best regards,
+
+[Your Name]",5,"The AI-generated email accurately includes all the mandated key facts: it acknowledges the meeting invitation, states the scheduling conflict due to a thesis progress review session, and proposes alternative times for the sync. The tone is polite and constructive, aligning well with the requested tone. There are no inaccuracies or omissions, making it deserving of a perfect score.",5,"The AI-generated email maintains a polite and constructive tone throughout, effectively mirroring the requested tone. It acknowledges the invitation, clearly states the scheduling conflict, and proposes alternative times for the meeting. The language used is respectful and professional, aligning well with the intent of declining the invitation while still expressing a desire to participate in the discussion. Therefore, it scores a 5 for perfect tone alignment.",5,"The email has a clear structure with a distinct subject line, proper greeting, and clean sign-off. The paragraphs are well-organized, making it easy to read and understand the message. The only minor issue is the phrase 'alternatively, Tuesday morning' which could be slightly clearer if rephrased, but it does not detract significantly from the overall clarity. Therefore, it meets the criteria for a high score."
+model_a,10,Follow up on a missing payment from a freelance client,Assertive yet professional,"Subject: Follow-Up on Overdue Payment: Invoice #2024-089
+
+Dear [Client's Name],
+
+I hope this message finds you well. I am writing to follow up on Invoice #2024-089 for the UI/UX responsive design delivery, which was due on June 1. As of today, the payment is now over two weeks past due.
+
+Could you please provide a status update on the processing of this payment or confirm if the bank transfer has been initiated? Timely resolution of this matter is essential for maintaining our ongoing collaboration.
+
+Thank you for your attention to this issue.
+
+Best regards,
+
+[Your Name]  
+[Your Position]  
+[Your Company]  
+[Your Contact Information]",5,"The AI-generated email accurately includes all mandated key facts: it mentions the invoice number, the due date, the fact that the payment is over two weeks past due, and requests a status update on processing or confirmation of the bank transfer. The tone is assertive yet professional, aligning well with the intent. There are no inaccuracies or omissions, just a slight variation in wording. Therefore, it meets the highest standard for Fact Recall Accuracy.",4,"The AI-generated email maintains a professional tone while being assertive about the overdue payment. It clearly states the invoice details and the overdue status, which aligns well with the requested tone. However, the phrase 'Timely resolution of this matter is essential for maintaining our ongoing collaboration' slightly softens the assertiveness, making it less direct than the human reference. Overall, it is effective but not perfectly aligned with the assertive yet professional tone requested.",5,"The email demonstrates strong structural clarity with a distinct subject line, proper greeting, and clear paragraphs. Each paragraph addresses a specific point, making it easy to read and understand. The sign-off is also clean and professional. Therefore, it meets the criteria for a flawless structural packaging."
+model_b,1,Follow up after a client discovery meeting,Formal and enthusiastic,"Subject: Follow-up on Client Discovery Meeting and Next Steps
+
+Dear [Client's Name],
+
+I wanted to express my sincere gratitude for taking the time to meet with us on Tuesday. We truly appreciated the opportunity to discuss your business goals and objectives. Our team is now reviewing the key takeaways and insights gathered during the meeting.
+
+As a follow-up, I have attached a preliminary project roadmap proposal for your review. This document outlines our initial thoughts on how to address your specific needs and achieve the desired outcomes.
+
+We are excited about the potential of this project and look forward to refining the proposal based on your feedback. To ensure we are aligned on the project scope and timeline, I would like to schedule a follow-up call for next Thursday at 10:00 AM. During this call, we will discuss any adjustments or changes you would like to make to the proposal.
+
+If this time does not work for you, please let me know and we will schedule an alternative time that suits your schedule.
+
+Thank you again for your time and consideration. We look forward to continuing this conversation and exploring how we can help you achieve your goals.
+
+Best regards,
+
+[Your Name]",4,"The AI-generated email accurately includes the key facts from the input scenario, such as thanking the client for their time on Tuesday, mentioning the attached preliminary project roadmap proposal, and requesting a follow-up call next Thursday at 10:00 AM. However, the wording is slightly more verbose and less direct than the human reference, which could lead to minor ambiguity. Overall, it captures all mandated points effectively but lacks the seamlessness of the ground truth.",4,"The AI-generated email maintains a formal tone and expresses enthusiasm about the project, aligning well with the requested tone. However, it includes some phrases that are slightly more casual, such as 'we truly appreciated' and 'we are excited about the potential,' which could be perceived as less formal. Overall, it captures the essence of the requested tone but does not fully embody the strict formality expected, leading to a score of 4.",5,"The email demonstrates strong structural clarity with a distinct subject line, a proper greeting, and clear paragraphs. Each paragraph serves a specific purpose, making the content easy to read and follow. The sign-off is also included, fulfilling all structural requirements outlined in the rubric. Therefore, it scores a 5."
+model_b,2,Request deadline extension for system integration,Apologetic yet professional,"Subject: Request for Deadline Extension: System Integration
+
+Dear Team,
+
+I wanted to reach out to you with a request for a deadline extension on our system integration project. Unfortunately, we've encountered an unexpected upstream API schema change that has impacted our data synchronization module, requiring additional time to resolve the issue.
+
+As you're aware, the initial deadline for completion was set for this Friday, June 26. Given the unforeseen circumstances, I'm respectfully requesting an extension to Tuesday, June 30. This will allow us to address the issue and ensure a seamless integration.
+
+I appreciate your understanding in this matter and am confident that with this additional time, we'll be able to deliver a high-quality outcome. Please let me know if this revised deadline is feasible, and I'll be happy to discuss further if needed.
+
+Thank you for your support and cooperation,
+
+[Your Name]",5,"The AI-generated email accurately includes all the mandated key facts: it states the initial deadline of Friday, June 26, mentions the unexpected upstream API schema change that affected the data synchronization module, and requests a new deadline of Tuesday, June 30. The tone is apologetic yet professional, aligning well with the intent. There are no false information or major omissions, making it a seamless and accurate representation of the request.",4,"The AI-generated email maintains a professional tone and conveys an apologetic sentiment regarding the request for an extension. However, it leans slightly towards a more casual tone with phrases like 'I wanted to reach out to you' and 'I'm respectfully requesting,' which could be perceived as less formal than the original human reference. While it effectively communicates the necessary information and expresses appreciation, the slight deviation from the requested tone prevents it from achieving a perfect score.",4,"The email has a clear subject line and a proper greeting. The paragraphs are well-structured and easy to read, with a logical flow of information. The sign-off is also present and appropriate. However, the greeting could be more personalized by addressing a specific individual rather than using 'Dear Team'. This minor issue prevents a perfect score."
+model_b,3,Urgent notification regarding database downtime,Urgent and transparent,"Subject: Urgent Notification: Scheduled Database Downtime Tonight
+
+Hi Team,
+
+I am writing to inform you of an urgent situation regarding our database maintenance. Tonight at 11:00 PM, we will be performing emergency maintenance to ensure the stability and security of our systems.
+
+Please be aware that this maintenance will result in a temporary downtime of approximately 45 minutes, during which all staging and production application environments will be inaccessible. We apologize for any inconvenience this may cause and appreciate your understanding in this matter.
+
+If you have any critical tasks or deadlines that may be impacted by this downtime, please reach out to your supervisor or the IT department to discuss alternative arrangements.
+
+Thank you for your cooperation and understanding,
+
+[Your Name]",5,"The AI-generated email accurately includes all the mandated key facts: the emergency database maintenance scheduled for tonight at 11:00 PM, the estimated downtime of approximately 45 minutes, and the note that all staging and production application environments will be temporarily inaccessible. The tone is urgent and transparent, aligning well with the intent. There are no false information or major omissions, thus deserving a perfect score.",3,"The AI-generated email conveys the urgency of the situation but does so in a somewhat casual tone by starting with 'Hi Team' and using phrases like 'appreciate your understanding.' While it includes all the mandated key facts, the overall tone lacks the strict urgency and formality expected in a critical notification. Therefore, it aligns with the requested tone but does not fully meet the expectations for urgency and transparency.",4,"The email has a clear subject line and a proper greeting, which are essential elements of structural clarity. The content is organized into distinct paragraphs that enhance readability. However, the sign-off could be improved by including a more formal closing, such as 'Best regards' or 'Sincerely,' followed by the sender's name and title. This omission prevents a perfect score."
+model_b,4,Congratulate a colleague on a successful research paper publication,Warm and celebratory,"Subject: Huge Congratulations on Your Publication!
+
+Dear [Colleague's Name],
+
+I just heard the fantastic news about your research paper on Green AI and Knowledge Distillation being accepted for publication! This is an incredible achievement, and I couldn't be more thrilled for you.
+
+Your hard work and dedication have truly paid off, and it's a testament to your expertise in the field. I'm also excited to hear that your paper will be presented at the upcoming CVPR 2026 workshop – what a fantastic opportunity to share your insights with the community!
+
+To celebrate this milestone, I'd love to grab a cup of coffee with you on campus tomorrow morning. Would you be free to meet at [location and time]? I'd love to hear more about your experience and share in your joy.
+
+Once again, huge congratulations on this outstanding achievement!
+
+Warm regards,
+
+[Your Name]",4,"The AI-generated email accurately includes all the mandated key facts: it congratulates the colleague on their paper about Green AI and Knowledge Distillation, mentions the acceptance for publication, notes the presentation at the CVPR 2026 workshop, and invites them for coffee on campus tomorrow morning. However, it slightly alters the wording by using 'accepted for publication' instead of 'accepted' and adds a specific request for a location and time for coffee, which was not mandated. Despite these minor changes, the core facts are all present and correctly conveyed, justifying a high score.",4,"The AI-generated email effectively captures a warm and celebratory tone, aligning well with the intent of congratulating a colleague. It expresses genuine excitement and appreciation for the colleague's achievement, which is consistent with the requested tone. The invitation for coffee to celebrate further enhances the warmth of the message. However, the use of 'Dear' instead of a more casual greeting like 'Hi' slightly detracts from the overall warmth, but it does not significantly impact the tone. Overall, the email is very close to perfect alignment with the requested tone.",5,"The email has a clear structure with a distinct subject line, proper greeting, well-organized paragraphs, and a clean sign-off. Each paragraph addresses a specific aspect of the congratulatory message, making it easy to read and understand. The invitation for coffee is also clearly stated, maintaining the warm and celebratory tone throughout."
+model_b,5,Reject a vendor proposal gracefully,"Polite, firm, and professional","Subject: Appreciation for Vendor Proposal and Future Consideration
+
+Dear [Vendor Representative],
+
+I wanted to express my sincere appreciation for taking the time to submit your proposal for our cloud migration services. Your team's effort and expertise are truly valued, and we appreciate the thoroughness of your submission.
+
+After careful consideration and review of your proposal, we have made the decision to proceed with an internal engineering solution for our current project requirements. Unfortunately, our current budget constraints necessitate this approach. Please know that this decision was not made lightly, and we are grateful for the opportunity to have considered your services.
+
+We will, however, keep your contact information on file for future fiscal years, as we anticipate our budget may allow for external solutions in the future. We appreciate your understanding and look forward to potentially collaborating with you in the future.
+
+Thank you again for your proposal and for your company's interest in working with us.
+
+Best regards,
+
+[Your Name]
+Corporate Communications Director",5,"The AI-generated email includes all the mandated key facts: it acknowledges the review of the proposal, states the decision to proceed with an internal solution due to budget constraints, and mentions that the vendor's contact information will be kept on file for future fiscal years. The tone is polite, firm, and professional, aligning well with the intent. There are no inaccuracies or omissions of major points, thus deserving a perfect score.",4,"The AI-generated email maintains a polite and professional tone throughout, effectively expressing appreciation for the vendor's proposal while firmly communicating the decision to proceed with an internal solution due to budget constraints. However, it slightly leans towards a more casual tone with phrases like 'truly valued' and 'thank you again,' which could be perceived as less formal than the requested tone. Overall, it aligns well with the requested tone but does not perfectly mirror the level of formality expected in a professional rejection, leading to a score of 4.",4,"The email has a clear subject line, a proper greeting, and a well-structured format with distinct paragraphs. Each paragraph addresses a specific point, making the message easy to read. The sign-off is also included, maintaining a professional tone throughout. However, the subject line could be more aligned with the rejection intent, which slightly detracts from the overall clarity of the structure. Therefore, it scores a 4."
+model_b,6,Invite an external professor to be a keynote speaker at a seminar,Respectful and formal,"Subject: Invitation to Keynote at UIU AI Research Seminar
+
+Dear Professor [Professor's Name],
+
+I am writing to extend an invitation for you to serve as a keynote speaker at the UIU AI Research Seminar, scheduled to take place on August 12. We are honored to have you consider this opportunity and believe your expertise in Low-Resource NLP and Multilingual Benchmarks would greatly enrich our event.
+
+The seminar aims to bring together leading researchers and industry professionals to discuss the latest advancements in AI research. Your presentation would undoubtedly be a highlight of the event, and we are confident that your insights would spark valuable discussions among our attendees.
+
+We would be delighted to cover all local honorariums and travel expenses associated with your participation. If you are available and willing to accept this invitation, please let us know by July 15 so we can finalize the arrangements.
+
+Thank you for your time and consideration, and we look forward to the possibility of having you join us.
+
+Best regards,
+
+[Your Name]
+Corporate Communications Director",4,"The AI-generated email accurately includes the key facts about the invitation to the UIU AI Research Seminar on August 12 and mentions the presentation topic of Low-Resource NLP and Multilingual Benchmarks. It also correctly states that the department will cover all local honorariums and travel expenses. However, it introduces a deadline for response (July 15) that was not part of the mandated facts, which could lead to confusion. Therefore, while it captures the core items well, the added detail creates slight ambiguity regarding the original request.",4,"The AI-generated email maintains a respectful and formal tone throughout, which aligns well with the requested tone for the invitation. However, it includes some phrases that are slightly more casual, such as 'we are honored to have you consider this opportunity' and 'we would be delighted to cover all local honorariums and travel expenses,' which could be perceived as less formal. Overall, while the tone is mostly appropriate, it dips into a slightly more casual style in places, preventing a perfect score.",4,"The email has a clear subject line and proper greeting. It is structured into distinct paragraphs that enhance readability. However, it lacks a formal closing phrase such as 'With high regards' or 'Sincerely,' which would elevate the professionalism of the sign-off. Overall, it meets most structural clarity requirements but is missing one element."
+model_b,7,Requesting clarification on ambiguous API documentation,Direct and collaborative,"Subject: Clarification Needed: API Documentation for Web Crawler Module
+
+Hi Team,
+
+I hope you're doing well. I'm reaching out to request some clarification on the API documentation for the web crawler module integration with the Pinecone vector database. Specifically, I'm having trouble understanding the response payload block schema for the batch upsert endpoint.
+
+To better grasp the requirements, could you please provide a raw JSON payload example for a multi-vector payload? This would greatly help us move forward with the integration. If there are any additional resources or documentation that can provide more context, please let me know.
+
+I appreciate your time and expertise in helping us clarify this.
+
+Best regards,
+[Your Name]",4,"The AI-generated email includes the core items from the input scenario, such as the integration of the web crawler module with the Pinecone vector database and the request for clarification on the response payload block schema for the batch upsert endpoint. However, it does not explicitly mention that the documentation is unclear, which could lead to slight ambiguity. Additionally, while it requests a raw JSON payload example for a multi-vector payload, it lacks the direct mention of ensuring parsers handle edge cases properly. Overall, it captures the main points but misses some minor details and clarity.",4,"The AI-generated email maintains a direct and collaborative tone, effectively addressing the request for clarification on the API documentation. However, the opening phrase 'I hope you're doing well' introduces a slightly casual element that detracts from the directness requested. Overall, the tone is mostly appropriate but not perfectly aligned with the specified tone, leading to a score in the 3-4 range.",4,"The email has a clear subject line, a proper greeting, and a clean sign-off. The paragraphs are well-structured and easy to read, with a logical flow of information. However, it could be improved by explicitly stating the intent to integrate the web crawler module with the Pinecone vector database earlier in the email. Overall, it meets most of the criteria for structural clarity but lacks a bit of specificity in the introduction."
+model_b,8,Remind students about code submission deadline,Firm and clear,"Subject: Urgent Reminder: Python Data Parsing Script Assignment Deadline
+
+Dear Students,
+
+This is a firm reminder that the Python data parsing script assignment is due this Sunday at 11:59 PM. It is essential that you complete and submit your work on time to avoid any potential penalties.
+
+Please note that late submissions will incur a 10% penalty per day, starting from the day after the deadline. To avoid this, ensure that you submit your work directly to your assigned GitHub Classroom repository by the specified deadline.
+
+If you have any questions or concerns, please do not hesitate to reach out to your instructor.
+
+Sincerely,
+[Your Name]",4,"The AI-generated email accurately includes the key facts about the assignment deadline, the penalty for late submissions, and the requirement for submissions to be made to GitHub Classroom repositories. However, it slightly misphrases the penalty by stating it 'starts from the day after the deadline,' which could lead to confusion. Overall, it captures the core items but introduces a minor ambiguity in the penalty phrasing.",4,"The AI-generated email maintains a firm and clear tone, effectively communicating the urgency of the assignment deadline and the penalties for late submissions. However, the phrase 'to avoid any potential penalties' introduces a slightly softer tone that could be interpreted as less firm. Overall, it aligns well with the requested tone but has minor deviations that prevent it from achieving a perfect score.",4,"The email has a clear subject line, proper greeting, and a clean sign-off. However, the paragraphs could be structured more clearly, as the second paragraph could be broken down for better readability. Overall, it meets most structural requirements but lacks some clarity in paragraph organization."
+model_b,9,Decline a meeting invitation due to scheduling conflict,Polite and constructive,"Subject: Rescheduling of AgroNest System Analysis Sync
+
+Hi [Meeting Organizer's Name],
+
+I appreciate you inviting me to the AgroNest system analysis sync on Monday at 2:00 PM. However, I have a prior commitment at that time for a thesis progress review session, which I must attend.
+
+Would it be possible to reschedule our sync to either Monday at 4:00 PM or Tuesday morning? I believe this would be a more suitable time for both of us, and I'm confident we can still achieve our goals.
+
+Please let me know if either of these alternatives work for you, and I look forward to hearing back from you soon.
+
+Best regards,
+[Your Name]",5,"The AI-generated email accurately includes all the mandated key facts: it acknowledges the invitation for the AgroNest system analysis sync at 2:00 PM, states the scheduling conflict due to a thesis progress review session, and proposes alternative times for the meeting (Monday at 4:00 PM or Tuesday morning). The tone is polite and constructive, aligning well with the requested tone. There are no inaccuracies or omissions, making it a seamless response.",4,"The AI-generated email maintains a polite and constructive tone throughout, effectively communicating the scheduling conflict while proposing alternative times for the meeting. The language used is respectful and professional, aligning well with the requested tone. However, the phrase 'I believe this would be a more suitable time for both of us' slightly dips into a more casual tone, which could be seen as unnecessary in a formal context. Despite this minor issue, the overall tone remains appropriate and effective for the situation.",5,"The email demonstrates a clear structure with a distinct subject line, proper greeting, and clean sign-off. The paragraphs are well-organized and easy to read, effectively conveying the message while maintaining a polite and constructive tone. Therefore, it meets the criteria for flawless structural packaging."
+model_b,10,Follow up on a missing payment from a freelance client,Assertive yet professional,"Subject: Overdue Payment: Invoice #2024-089 for UI/UX Responsive Design Delivery
+
+Dear [Client's Name],
+
+I am writing to bring to your attention that the payment for Invoice #2024-089, which was due on June 1, is now over two weeks past its due date. As per our agreement, timely payment is essential for the continuation of our collaboration.
+
+I would appreciate it if you could provide a status update on the processing of this payment or confirm the details of the bank transfer. Your prompt response will enable us to move forward with our project timeline.
+
+Please let me know if there are any issues or concerns that may have caused the delay. I look forward to resolving this matter as soon as possible.
+
+Best regards,
+[Your Name]",5,"The AI-generated email accurately includes all mandated key facts: it mentions the invoice number (#2024-089), the due date (June 1), and notes that the payment is over two weeks past due. It also requests a status update on the processing of the payment or confirmation of the bank transfer. The tone is assertive yet professional, aligning well with the requested tone. There are no false information or major omissions, making it a strong response.",4,"The AI-generated email maintains a professional tone and is assertive in addressing the overdue payment. It clearly states the invoice details and the importance of timely payment, aligning well with the requested tone. However, it slightly leans towards being more formal and less assertive than the human reference, which could be perceived as less urgent. Overall, it meets the criteria for a score of 4, as it is mostly appropriate but lacks a bit of the assertiveness expected in the tone.",4,"The AI-generated email contains a clear subject line, a proper greeting, and well-structured paragraphs that enhance readability. However, it lacks a clean sign-off, as 'Best regards' could be considered less formal than 'Regards' in a professional context. Overall, the structure is strong, but the missing element in the sign-off prevents it from achieving a perfect score."

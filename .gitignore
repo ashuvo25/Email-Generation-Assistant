@@ -1,0 +1,20 @@
+# Local environment variables (Contains sensitive API keys)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual Environments
+env/
+venv/
+engine/
+
+# IDE and System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
